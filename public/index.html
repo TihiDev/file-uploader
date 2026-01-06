@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>File Upload - TihiDev</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <p><img src="/logo.png" alt="TihiDev Logo" width="100" /></p>
+    <h1>File Upload - TihiDev</h1><br>
+    <main class="container">
+      <h2>Upload a file</h2>
+      <form id="uploadForm">
+        <input type="file" id="fileInput" name="file" />
+        <button type="submit">Upload</button>
+      </form>
+
+      <div id="progressContainer" class="hidden">
+        <progress id="progress" value="0" max="100"></progress>
+        <span id="progressText">0%</span>
+      </div>
+
+      <h2>Uploads</h2>
+      <ul id="uploadsList"></ul>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
